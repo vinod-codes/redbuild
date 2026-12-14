@@ -1,0 +1,5 @@
+$ ./deploy.sh
+./deploy.sh: line 4: ./scripts/migrate.sh: Permission denied
+./deploy.sh: line 9: /var/www/my-app/config.json: Permission denied
+cp: cannot create regular file '/var/www/my-app/config.json': Permission denied
+Error: Process completed with exit code 1.

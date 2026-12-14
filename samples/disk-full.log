@@ -1,0 +1,20 @@
+$ docker build -t my-app .
+[+] Building 48.2s (6/9)
+ => [internal] load build definition from Dockerfile
+ => [1/5] FROM node:20-alpine
+ => [2/5] WORKDIR /app
+ => [3/5] COPY package*.json ./
+ => [4/5] RUN npm ci
+ => ERROR [4/5] RUN npm ci
+------
+ > [4/5] RUN npm ci:
+1.204 npm ERR! code ENOSPC
+1.204 npm ERR! syscall write
+1.204 npm ERR! errno -28
+1.204 npm ERR! nospc ENOSPC: no space left on device, write
+------
+failed to solve: process "/bin/sh -c npm ci" did not complete successfully: exit code: 1
+$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        20G   20G     0 100% /
+Error: Process completed with exit code 1.

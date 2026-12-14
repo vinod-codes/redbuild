@@ -1,0 +1,11 @@
+$ terraform plan
+╷
+│ Error: Unsupported argument
+│
+│   on main.tf line 14, in resource "aws_instance" "web":
+│   14:   instanse_type = "t2.micro"
+│
+│ An argument named "instanse_type" is not expected here. Did you mean
+│ "instance_type"?
+╵
+Error: Process completed with exit code 1.

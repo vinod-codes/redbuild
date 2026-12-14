@@ -1,0 +1,13 @@
+$ python3 app.py
+Traceback (most recent call last):
+  File "/home/runner/work/my-app/my-app/app.py", line 17, in <module>
+    db_url = os.environ['DATABASE_URL']
+KeyError: 'DATABASE_URL'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/my-app/my-app/app.py", line 19, in <module>
+    raise RuntimeError("DATABASE_URL environment variable is not set")
+RuntimeError: DATABASE_URL environment variable is not set
+Error: Process completed with exit code 1.

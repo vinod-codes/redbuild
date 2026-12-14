@@ -1,0 +1,23 @@
+$ pytest -v
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.3.2, pluggy-1.5.0
+collected 3 items
+
+tests/test_auth.py::test_login_ok PASSED                                [ 33%]
+tests/test_auth.py::test_login_wrong_password PASSED                    [ 66%]
+tests/test_auth.py::test_signup_validates_email FAILED                 [100%]
+
+=================================== FAILURES ===================================
+_____________________ test_signup_validates_email ______________________
+
+    def test_signup_validates_email():
+        response = signup("not-an-email")
+>       assert response.status_code == 400
+E       assert 200 == 400
+E        +  where 200 = <Response [200]>.status_code
+
+tests/test_auth.py:42: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_auth.py::test_signup_validates_email - assert 200 == 400
+========================= 1 failed, 2 passed in 0.84s =========================
+Error: Process completed with exit code 1.

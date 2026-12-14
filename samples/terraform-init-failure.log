@@ -1,0 +1,11 @@
+$ terraform plan
+╷
+│ Error: Failed to install provider
+│
+│ Error while installing hashicorp/aws v9.99.9: could not query
+│ provider registry for registry.terraform.io/hashicorp/aws: the
+│ request failed after 2 attempts, please try again later: Get
+│ "https://registry.terraform.io/v1/providers/hashicorp/aws/9.99.9/download/darwin/arm64":
+│ dial tcp: lookup registry.terraform.io: no such host
+╵
+Error: Process completed with exit code 1.
